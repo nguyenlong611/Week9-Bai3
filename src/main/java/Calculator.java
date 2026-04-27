@@ -5,8 +5,8 @@ public class Calculator {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(Calculator.class);
 
-    public int tinhtong(int a, int b) {
-        int result = a + b;
+    public int sum(int a, int b) {
+        int result = a - b;
         LOGGER.info("In add() method: a={}, b={}, result={}", a, b, result);
         return result;
     }
